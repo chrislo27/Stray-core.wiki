@@ -1,7 +1,5 @@
 Table of Contents
 
- * **Player's Wiki**
+ * **Wiki**
    * 
-
- * **Developer's Wiki**
    * 
