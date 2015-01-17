@@ -1,4 +1,4 @@
- # Table of Contents
+Table of Contents
 
  * **Player's Wiki**
    * 
