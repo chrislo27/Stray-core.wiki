@@ -1,2 +1,7 @@
-Table of Contents
-* 
+ # Table of Contents
+
+ * **Player's Wiki**
+   * 
+
+ * **Developer's Wiki**
+   * 
