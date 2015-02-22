@@ -1,1 +1,1 @@
-Non-solid block that when triggered with the shown key will activate all [[Toggle]] blocks of its colour for 5 seconds, counting down with a sound and display.
+Non-solid block that when triggered with the shown key will activate all [[Toggle]] blocks of its colour for five seconds, counting down with a sound and display.
