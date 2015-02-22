@@ -1,0 +1,1 @@
+Non-solid block that is only solid from the top.
