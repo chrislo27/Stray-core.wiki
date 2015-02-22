@@ -1,0 +1,1 @@
+Non-solid block that can be read by standing next to it and pressing the shown button.
