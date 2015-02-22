@@ -1,0 +1,1 @@
+Non-solid block that when an entity touches the bottom quarter of it they will die.
