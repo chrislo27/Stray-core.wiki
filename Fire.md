@@ -1,0 +1,1 @@
+Non-solid block that will set flammable entities on fire for 1 second.
