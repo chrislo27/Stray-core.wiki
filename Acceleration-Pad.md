@@ -1,0 +1,1 @@
+Solid block that accelerates entities on it Very Fast™. To be more specific, this block has a negative friction value.
