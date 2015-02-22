@@ -1,0 +1,1 @@
+Solid block with very low friction (0.175 to be exact).
