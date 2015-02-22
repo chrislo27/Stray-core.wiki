@@ -1,0 +1,1 @@
+Solid block that accelerates entities upward if in its area. Can be blocked by solid blocks.
