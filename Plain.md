@@ -1,0 +1,1 @@
+Solid block. No special qualities.
