@@ -1,0 +1,1 @@
+Solid block that when a Weighted entity is on will trigger all [[Toggle]] blocks of its colour.
