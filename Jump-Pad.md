@@ -1,0 +1,1 @@
+Solid block that boosts an entity into the air when touched. To be more specific, the entity will have its vertical velocity increased by 15.
