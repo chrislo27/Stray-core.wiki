@@ -1,0 +1,1 @@
+Non-solid block that when touched, will be the location of the player should the player die.
