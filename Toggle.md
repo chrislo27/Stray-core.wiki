@@ -1,0 +1,1 @@
+Solid block. Will be non-solid if a [[Timer]] or [[Button]] is triggering it.
